@@ -1,0 +1,9 @@
+services:
+    -
+        class: IanFlanagan\PhpstanRules\NoDependencyCyclesBetweenClasses\ClassDependencyCollector
+        tags:
+            - phpstan.collector
+    -
+        class: IanFlanagan\PhpstanRules\NoDependencyCyclesBetweenClasses\NoDependencyCyclesBetweenClassesRule
+        tags:
+            - phpstan.rules.rule
