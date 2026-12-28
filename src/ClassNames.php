@@ -38,7 +38,8 @@ final class ClassNames extends NodeVisitorAbstract
     public static function in(Node $class): array
     {
         $visitor = new self();
-        new NodeTraverser($visitor)->traverse([$class]);
+        $traverser = new NodeTraverser($visitor);
+        $traverser->traverse([$class]);
 
         return $visitor->names;
     }
